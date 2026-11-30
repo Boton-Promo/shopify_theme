@@ -14,6 +14,7 @@
       "blocks": {
         "slide_NEKPPB": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image_link": "shopify://pages/orden-de-compra-boton-promo-1",
             "image_1": "shopify://shop_images/banner_cierre_navidad.jpg",
