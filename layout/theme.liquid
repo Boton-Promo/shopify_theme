@@ -501,33 +501,35 @@
     </script>
 <!--
 ═══════════════════════════════════════════════════════════════════════
-  PRE-NAVIDAD v4.7 (menú siempre sobre foto de producto + botón ON/OFF)
-  Boton Promo / esferos.com — CIERRE DE NAVIDAD: 21 DE DICIEMBRE
+  PRE-NAVIDAD & AÑO NUEVO v4.8 — Boton Promo / esferos.com
+  REGRESO: MIÉRCOLES 20 DE ENERO 2027
+
+  • Mensaje: Navidad y Feliz Año Nuevo · Regresamos el miércoles 20 de enero 2027
+  • Mega menú y desplegables por encima de la imagen del producto
+  • Producto: nieve y Papá Noel pasan DETRÁS de las imágenes
+  • Botón flotante en la esquina inferior derecha para encender/apagar
+  • Velocidad de nieve original
 ═══════════════════════════════════════════════════════════════════════
 -->
-
 
 <div id="nv-snow-wrap" style="position:fixed;inset:0;pointer-events:none;z-index:2;"></div>
 <div id="nv-layer" style="position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:2;"></div>
 
-
 <div id="nv-count" style="display:none">
   <button type="button" id="nv-x" aria-label="Cerrar contador">&times;</button>
-  <div class="nv-ico">🎅🦌</div>
+  <div class="nv-ico">🎅🎄🥂</div>
   <div class="nv-body">
-    <div class="nv-lbl" id="nv-lbl">Faltan</div>
+    <div class="nv-lbl" id="nv-lbl">¡Navidad y Feliz Año Nuevo!</div>
     <div class="nv-days"><span id="nv-d">0</span><small id="nv-u">días</small></div>
-    <div class="nv-sub" id="nv-sub">para el cierre navidad de Boton Promo 🎄</div>
+    <div class="nv-sub" id="nv-sub">Regresamos el miércoles 20 de enero 2027 ✨</div>
     <div class="nv-clock" id="nv-clock">Próximo día en <b id="nv-t">00:00:00</b></div>
   </div>
 </div>
-
 
 <button type="button" id="nv-toggle" aria-pressed="true" title="Activar o desactivar animación navideña">
   <span class="nv-t-ico" id="nv-t-ico">❄️</span>
   <span class="nv-t-txt" id="nv-t-txt">Animación ON</span>
 </button>
-
 
 <style>
 /* ─── ENCABEZADO Y MENÚ DESPLEGABLE SIEMPRE POR ENCIMA DEL PRODUCTO ─── */
@@ -538,7 +540,6 @@ header,
 .wp-header {
   z-index: 2147483647 !important;
 }
-
 
 #shopify-section-header *,
 header *,
@@ -558,7 +559,6 @@ header *,
   opacity: 1 !important;
 }
 
-
 /* ─── CONTENEDOR ANTI-ESPACIOS PARA SHOPIFY ────────── */
 .shopify-section:has(#nv-snow-wrap),
 .shopify-section:has(#nv-count),
@@ -567,7 +567,6 @@ header *,
   margin: 0 !important;
   padding: 0 !important;
 }
-
 
 /* ─── CONTADOR ─────────────────────────────────────── */
 #nv-count{
@@ -580,9 +579,9 @@ header *,
   animation:nvPop .6s cubic-bezier(.2,1.4,.4,1);
   max-width:calc(100vw - 28px);
 }
-#nv-count .nv-ico{font-size:28px;line-height:1}
+#nv-count .nv-ico{font-size:26px;line-height:1}
 #nv-count .nv-body{line-height:1.15;text-align:left}
-#nv-count .nv-lbl{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:#ffd34d;font-weight:700}
+#nv-count .nv-lbl{font-size:10px;text-transform:uppercase;letter-spacing:1.2px;color:#ffd34d;font-weight:700}
 #nv-count .nv-days{font-size:30px;font-weight:900;color:#fff;display:flex;align-items:baseline;gap:5px}
 #nv-count .nv-days small{font-size:13px;font-weight:700;color:#ffd34d}
 #nv-count .nv-sub{font-size:11px;color:#cfeee0;font-weight:600;white-space:nowrap}
@@ -594,7 +593,6 @@ header *,
   cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;
 }
 @keyframes nvPop{0%{transform:translateX(-50%) scale(.6);opacity:0}100%{transform:translateX(-50%) scale(1);opacity:1}}
-
 
 /* ─── BOTÓN ON/OFF ESQUINA INFERIOR DERECHA ─────────── */
 #nv-toggle{
@@ -616,7 +614,6 @@ header *,
 }
 #nv-toggle .nv-t-ico{font-size:14px;line-height:1}
 
-
 /* ─── TRINEO Y PANCARTA ────────────────────────────── */
 .nv-sleigh{
   position:fixed;left:0;display:flex;align-items:center;pointer-events:none;
@@ -625,7 +622,7 @@ header *,
 .nv-bob{display:flex;align-items:center;animation:nvBob 1.4s ease-in-out infinite}
 .nv-banner{
   position:relative;margin-right:26px;background:#fffdf5;border:2px solid #c8102e;
-  color:#c8102e;font:800 14px 'Segoe UI',Arial,sans-serif;padding:6px 14px;
+  color:#c8102e;font:800 13.5px 'Segoe UI',Arial,sans-serif;padding:6px 14px;
   border-radius:4px;white-space:nowrap;transform-origin:right center;
   box-shadow:0 3px 10px rgba(0,0,0,.2);animation:nvFlap 1.1s ease-in-out infinite alternate;
 }
@@ -641,18 +638,16 @@ header *,
 @keyframes nvLeg{from{transform:rotate(-20deg)}to{transform:rotate(20deg)}}
 @keyframes nvGlow{from{filter:drop-shadow(0 0 2px #ff2a2a)}to{filter:drop-shadow(0 0 9px #ff2a2a)}}
 
-
 /* ─── MÓVIL ────────────────────────────────────────── */
 @media(max-width:600px){
   #nv-count{padding:6px 12px 6px 8px;bottom:56px}
   #nv-count .nv-days{font-size:24px}
-  #nv-count .nv-ico{font-size:20px}
-  #nv-count .nv-sub{font-size:9.5px;white-space:normal;max-width:170px}
+  #nv-count .nv-ico{font-size:18px}
+  #nv-count .nv-sub{font-size:9.5px;white-space:normal;max-width:195px}
   #nv-toggle{right:10px;bottom:10px;padding:7px 11px;font-size:11px}
-  .nv-banner{font-size:11px;padding:4px 8px}
+  .nv-banner{font-size:10.5px;padding:4px 8px;white-space:normal;max-width:240px}
   .nv-sleigh svg{width:210px;height:auto}
 }
-
 
 /* ─── PRODUCTO: sección baja para no tapar el menú, pero imagen sobre nieve ─── */
 .wp-main-product,
@@ -660,7 +655,6 @@ header *,
   position: relative;
   z-index: 1;
 }
-
 
 #ap_product_detail_media,
 .wp-main-product .product__media,
@@ -683,45 +677,38 @@ body.template-product .product-featured-img {
 }
 </style>
 
-
 <script>
 (function(){
 'use strict';
 
-
 /* ═══ CONFIGURACIÓN ═══════════════════════════════════
-   close = fecha de cierre [mes, día]  → 21 de diciembre
-   from / until = rango en el que se muestra todo.
-   until = día del cierre: el 22 se apaga solo.
+   returnDate = [año, mes, día] → 20 de enero de 2027
+   Activo desde el 1 de noviembre hasta el 20 de enero.
    FORCE_ON solo para pruebas fuera de fecha.            */
 const CFG = {
-  close: [12, 21],
+  returnDate: [2027, 1, 20],
   from:  [11, 1],
-  until: [12, 21],
+  until: [1, 20],
   FORCE_ON: false,
   sleighFirst: 3500,
   sleighEvery: 32000,
   sleighDur: 16
 };
 
-
 const nowD = new Date();
 const md   = (nowD.getMonth()+1)*100 + nowD.getDate();
-const inRange = md >= CFG.from[0]*100+CFG.from[1] && md <= CFG.until[0]*100+CFG.until[1];
+const inRange = (md >= CFG.from[0]*100+CFG.from[1]) || (md <= CFG.until[0]*100+CFG.until[1]);
 if(!CFG.FORCE_ON && !inRange) return;
-
 
 const IS_PROD  = document.body.classList.contains('template-product') || /\/products\//.test(location.pathname) || !!document.getElementById('ap_product_detail_media');
 const IS_TOUCH = window.matchMedia('(pointer:coarse)').matches;
 const REDUCED  = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
 
 const Z_BG = IS_PROD ? 2 : 99990;
 const snowWrap = document.getElementById('nv-snow-wrap');
 const layer = document.getElementById('nv-layer');
 if(snowWrap) snowWrap.style.zIndex = Z_BG;
 if(layer) layer.style.zIndex = Z_BG;
-
 
 if(IS_PROD){
   const sel=['#ap_product_detail_media','.product__media-wrapper','.product__media','.product-photo-container',
@@ -737,18 +724,14 @@ if(IS_PROD){
   document.addEventListener('DOMContentLoaded',up);
 }
 
-
-/* ═══ CONTADOR AL CIERRE (21 DIC) ═════════════════════ */
-const CLOSE_DAY = CFG.close[1];
+/* ═══ CONTADOR AL REGRESO (20 ENE 2027) ════════════════ */
 function pad(n){return String(n).padStart(2,'0');}
-
 
 function calc(){
   const n = new Date();
   const today = new Date(n.getFullYear(), n.getMonth(), n.getDate());
-  let target = new Date(n.getFullYear(), CFG.close[0]-1, CFG.close[1]);
-  if(today > target) target = new Date(n.getFullYear()+1, CFG.close[0]-1, CFG.close[1]);
-  const days = Math.round((target - today)/864e5);
+  const target = new Date(CFG.returnDate[0], CFG.returnDate[1]-1, CFG.returnDate[2]);
+  const days = Math.max(0, Math.round((target - today)/864e5));
   const nextMidnight = new Date(n.getFullYear(), n.getMonth(), n.getDate()+1);
   const s = Math.max(0, Math.floor((nextMidnight - n)/1000));
   return {
@@ -757,18 +740,15 @@ function calc(){
   };
 }
 
-
 function bannerText(d){
-  if(d === 0) return '🎄 ¡Hoy es el cierre de Navidad de Boton Promo! 🎁';
-  if(d === 1) return '🎄 ¡Falta 1 día para el cierre navidad de Boton Promo! 🎁';
-  return '🎄 Faltan ' + d + ' días para el cierre navidad de Boton Promo 🎁';
+  if(d === 0) return '🎄 ¡Feliz Navidad y Año Nuevo! Hoy regresamos · Boton Promo 🥂';
+  if(d === 1) return '🎄 ¡Feliz Navidad y Año Nuevo! Regresamos mañana 20 de enero 2027 🥂';
+  return '🎄 ¡Feliz Navidad y Año Nuevo! Regresamos el miércoles 20 de enero 2027 🥂';
 }
-
 
 const box = document.getElementById('nv-count');
 let closed = false;
 try{ closed = sessionStorage.getItem('nvClosed')==='1'; }catch(e){}
-
 
 const closeBtn = document.getElementById('nv-x');
 if(closeBtn){
@@ -777,7 +757,6 @@ if(closeBtn){
     try{ sessionStorage.setItem('nvClosed','1'); }catch(e){}
   });
 }
-
 
 function tick(){
   const c = calc();
@@ -789,25 +768,23 @@ function tick(){
         t = document.getElementById('nv-t');
   if(!d || !u || !l || !s) return;
 
-
   if(c.days === 0){
-    l.textContent = '¡HOY ES EL!';
-    d.textContent = String(CLOSE_DAY);
-    u.textContent = 'dic';
-    s.textContent = 'Cierre Navidad Boton Promo 🎄';
+    l.textContent = '¡Navidad y Feliz Año Nuevo!';
+    d.textContent = '20';
+    u.textContent = 'ene';
+    s.textContent = '¡Hoy regresamos! Boton Promo 🥂';
     if(k) k.style.display = 'none';
   } else {
-    l.textContent = c.days === 1 ? 'Falta' : 'Faltan';
+    l.textContent = '¡Navidad y Feliz Año Nuevo!';
     d.textContent = c.days;
-    u.textContent = c.days === 1 ? 'día' : 'días';
-    s.textContent = 'para el cierre navidad de Boton Promo 🎄';
+    u.textContent = c.days === 1 ? 'día para regresar' : 'días para regresar';
+    s.textContent = 'Regresamos el miércoles 20 de enero 2027 ✨';
     if(k) k.style.display = 'block';
     if(t) t.textContent = c.clock;
   }
 }
 tick();
 setInterval(tick, 1000);
-
 
 /* ═══ ESTADO ON / OFF GENERAL ═════════════════════════ */
 let animEnabled = true;
@@ -816,11 +793,9 @@ try{
   if(saved === '0') animEnabled = false;
 }catch(e){}
 
-
 const toggleBtn = document.getElementById('nv-toggle');
 const toggleIco = document.getElementById('nv-t-ico');
 const toggleTxt = document.getElementById('nv-t-txt');
-
 
 function applyAnimState(){
   if(snowWrap) snowWrap.style.display = animEnabled ? 'block' : 'none';
@@ -840,7 +815,6 @@ function applyAnimState(){
   if(toggleTxt) toggleTxt.textContent = animEnabled ? 'Animación ON' : 'Animación OFF';
 }
 
-
 if(toggleBtn){
   toggleBtn.addEventListener('click',()=>{
     animEnabled = !animEnabled;
@@ -849,9 +823,7 @@ if(toggleBtn){
   });
 }
 
-
 applyAnimState();
-
 
 /* ═══ NIEVE (velocidad original) ══════════════════════ */
 if(snowWrap){
@@ -863,7 +835,6 @@ if(snowWrap){
   function resize(){W=cv.width=window.innerWidth;H=cv.height=window.innerHeight;}
   resize();
   window.addEventListener('resize',resize);
-
 
   const COUNT = REDUCED ? 25 : (IS_TOUCH ? 45 : 90);
   const flakes = Array.from({length:COUNT},()=>({
@@ -878,7 +849,6 @@ if(snowWrap){
   }));
   let mX = window.innerWidth/2;
   document.addEventListener('mousemove',e=>{mX=e.clientX;},{passive:true});
-
 
   function snow(){
     ctx.clearRect(0,0,W,H);
@@ -905,7 +875,6 @@ if(snowWrap){
   }
   snow();
 }
-
 
 /* ═══ TRINEO + RENO + PANCARTA ════════════════════════ */
 const SLEIGH_SVG = `
@@ -950,7 +919,6 @@ const SLEIGH_SVG = `
   </g>
 </svg>`;
 
-
 let sleighOn = false;
 function sendSleigh(){
   if(!animEnabled || sleighOn || document.hidden) return;
@@ -969,9 +937,7 @@ if(!REDUCED){
   setInterval(sendSleigh, CFG.sleighEvery);
 }
 
-
 })();
 </script>
-
 
 {% endif %}
